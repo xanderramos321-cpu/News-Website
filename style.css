@@ -1,0 +1,594 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html {
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+
+}
+body{
+    background-color: black;
+    font-family: 'Ubuntu', sand-serif;
+    width: 100%;
+    min-height: 100vh;
+    color: white;
+    animation: fadeIn 1s ease-in-out; /* Fade-in animation on page load */
+    
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+
+}
+@keyframes slideInLeft {
+    from { transform: translateX(-50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+
+}
+@keyframes slideInRight {
+    from { transform: translateX(50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+
+}
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+
+}
+a {
+    color: white; /* Ensures all links remain white, matching the original text color */
+    text-decoration: none;
+    transition: color 0.4s ease, transform 0.4s ease, text-shadow 0.4s ease; /* Smoother, longer transitions */
+
+}
+a:hover {
+    text-decoration: underline;
+    transform: scale(1.05); /* Slight scale on hover for interactivity */
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.5); /* Subtle glow effect */
+
+}
+::-webkit-scrollbar{
+    width: 8px;
+
+}
+::-webkit-scrollbar-track{
+    background-color: transparent;
+    
+}
+::-webkit-scrollbar-thumb{
+    background-color: #999;
+    border-radius: 100px;
+    transition: background-color 0.3s ease; /* Smooth color change */
+
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #ccc; /* Brighter on hover */
+
+}
+.topHeadlines .right .topNews ::-webkit-scrollbar{
+    width: 6px;
+    
+}
+.topHeadlines .right .topNews ::-webkit-scrollbar-thumb{
+    background-color: #777;
+    transition: background-color 0.3s ease;
+
+}
+.topHeadlines .right .topNews ::-webkit-scrollbar-thumb:hover {
+    background-color: #aaa;
+
+}
+.header{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 50px;
+    background-color: #0b0b11;
+    z-index: 10; /* Ensure header stays on top */
+    transition: background-color 0.3s ease; /* Smooth background change */
+
+}
+.logo{
+    font-size: 45px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+
+}
+.logo:hover {
+    color: #aaa; /* Subtle color shift */
+    transform: scale(1.02); /* Slight enlargement */
+
+}
+nav ul{
+    display: flex;
+    
+}
+nav ul li{
+    list-style: none;
+    margin: 0 15px;
+    padding: 0 10px;
+    border-left: 1px solid #fff0;
+    border-right: 1px solid #fff0;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+    
+}
+nav ul li:hover{
+    border-left: 1px solid #fff;
+    border-right: 1px solid #fff;
+    transform: translateY(-2px); /* Lift effect */
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: #ffff;
+    letter-spacing: 1px;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+
+}
+nav ul li a:hover {
+    color: #ccc; /* Softer white */
+    letter-spacing: 2px; /* Slight spread */
+
+}
+.topHeadlines{
+    padding: 100px 50px 50px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    animation: fadeIn 1s ease-in-out; /* Fade-in animation */
+    
+}
+.topHeadlines .left{
+    padding: 10px 30px;
+    animation: slideInLeft 1s ease-in-out; /* Slide in from left */
+    
+}
+.topHeadlines .left > .title{
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+    transition: color 0.3s ease;
+
+}
+.topHeadlines .left > .title:hover {
+    color: #ccc;
+
+}
+.topHeadlines .left .img{
+    width: 100%;
+    height: 400px;
+    background-color: #a04;
+    background-image: url('https://media.philstar.com/photos/2024/11/24/a2213_2024-11-24_21-54-2859_thumbnail.jpg');
+    background-size: cover;
+    background-position: center;
+    transition: filter 0.4s ease, transform 0.4s ease; /* Smooth brightness and scale */
+
+}
+.topHeadlines .left .img:hover {
+    filter: brightness(1.1); /* Brighten on hover */
+    transform: scale(1.02); /* Slight zoom */
+
+}
+.topHeadlines .left .text{
+    padding: 20px 15px 10px;
+    
+}
+.topHeadlines .left .text .title h2{
+    font-size: 20px;
+    left-spacing: 1px;
+    display: inline;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+
+}
+.topHeadlines .left .text .title h2:hover{
+    text-decoration: underline;
+    color: #ccc;
+    transform: translateX(5px); /* Slide right on hover */
+
+}
+.topHeadlines .left .text .description{
+    font-size: 15px;
+    margin-top: 10px;
+    color: #aaa;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+
+}
+.topHeadlines .left .text .description:hover {
+    color: #ccc;
+
+}
+.topHeadlines .right{
+    padding: 10px;
+    width: 100%;
+    height: 500px;
+    animation: slideInRight 1s ease-in-out; /* Slide in from right */
+    
+}
+.topHeadlines .right > .title{
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+    transition: color 0.3s ease;
+
+}
+.topHeadlines .right > .title:hover {
+    color: #ccc;
+
+}
+.topHeadlines .right .topNews{
+    padding: 7px;
+    height: 85%;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    overflow-y: scroll;
+    transition: border-color 0.3s ease;
+
+}
+.topHeadlines .right .topNews:hover {
+    border-color: #ccc;
+
+}
+.topHeadlines .right .topNews .news{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+
+}
+.topHeadlines .right .topNews .news:hover {
+    transform: translateY(-5px); /* Lift on hover */
+
+}
+.topHeadlines .right .topNews .news .img{
+    width: 170px;
+    height: 120px;
+    background-color: #a04;
+    background-image: url('https://media.philstar.com/photos/2025/11/11/bojie-dy-3_2025-11-11_18-09-53.jpg');
+    background-size: cover;
+    background-position: center;
+    transition: filter 0.4s ease, transform 0.4s ease;
+
+}
+.topHeadlines .right .topNews .news .img:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+
+}
+.topHeadlines .right .topNews .news:nth-child(2) .img{
+    background-image: url('https://media.philstar.com/photos/2025/11/10/satellite-uwan-5pm-nov10_2025-11-10_17-56-37.jpg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(3) .img{
+    background-image: url('https://media.philstar.com/photos/2020/01/23/15-bato-dela-rosa-geremypintolo2019-07-0422-47-422019-07-0510-23-39_2020-01-23_15-52-40.jpg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(4) .img{
+    background-image: url('https://media.philstar.com/photos/2025/11/10/afp2025111083jx8kfv2midrestopshotphilippinesweathertyphoon_2025-11-10_17-58-31.jpg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(5) .img{
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/176285602557920251105-typhoon-tino-cebu-talisay-AFP-3.jpg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(6) .img{
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/176283447592520251110-sty-uwan-aftermath-la-union-MT11.jpg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(7) .img{
+    background-image: url('https://bandera.inquirer.net/files/2025/11/albino.png.avif');
+
+}
+.topHeadlines .right .topNews .news:nth-child(8) .img{
+    background-image: url('https://newsinfo.inquirer.net/files/2025/08/Screenshot-2025-08-22-at-4.34.13-PM-2048x980.png');
+
+}
+.topHeadlines .right .topNews .news:nth-child(9) .img{
+    background-image: url('https://newsinfo.inquirer.net/files/2025/09/1097504-2048x1290.jpeg');
+
+}
+.topHeadlines .right .topNews .news:nth-child(10) .img{
+    background-image: url('https://newsinfo.inquirer.net/files/2025/11/seawall-Catbalogan-City-10November2025.jpg.avif');
+
+}
+.topHeadlines .right .topNews .news .text{
+    margin-inline: 10px;
+    
+}
+
+.topHeadlines .right .topNews .news .text .title{
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+
+}
+.topHeadlines .right .topNews .news .text .title:hover{
+    text-decoration: underline;
+    color: #ccc;
+    transform: translateX(3px);
+
+}
+.page2 {
+    width: 100%;
+    background-color: #16161d;
+    min-height: 100vh;
+    padding: 50px;
+    animation: fadeIn 1s ease-in-out; /* Fade-in animation */
+
+}
+
+.page2 .page {
+    padding: 30px 0;
+    border-bottom: 1px solid #555;
+    animation: fadeIn 1s ease-in-out; /* Base fade-in animation for sections */
+    scroll-margin-top: 120px; /* Aligns scroll to the title, offsetting fixed header */
+    transition: border-color 0.3s ease;
+
+}
+.page2 .page:hover {
+    border-color: #777; /* Subtle border change on hover */
+
+}
+.page2 .page :last-child {
+    border-bottom: none;
+    
+}
+
+/* Staggered animation delays aligned to href names (order in HTML) */
+
+#entertainmenPage {
+    animation-delay: 0s; /* First section */
+
+}
+#sportsNews {
+    animation-delay: 1s; /* Second section */
+
+}
+#comicPage {
+    animation-delay: 2s; /* Third section */
+
+}
+#fashionNews {
+    animation-delay: 3s; /* Fourth section */
+
+}
+#editorialPage {
+    animation-delay: 4s; /* Fifth section */
+
+}
+
+.page2 .page > .title h2 {
+    font-size: 40px;
+    cursor: pointer;
+    display: inline;
+    transition: color 0.4s ease, transform 0.4s ease;
+
+}
+
+.page2 .page > .title h2:hover {
+    text-decoration: underline;
+    color: #ccc;
+    transform: scale(1.02);
+
+}
+
+.page2 .page .pageBox {
+    width: 100%;
+    background-color: #999;
+    margin-top: 20px;
+    display: flex;
+    transition: background-color 0.3s ease;
+
+}
+.page2 .page .pageBox:hover {
+    background-color: #aaa; /* Slight lighten */
+
+}
+
+.page2 .page .pageBox .pageCard {
+    width: calc(100% / 5 - 20px);
+   /* min-height: 250px;*/
+    margin: 10px; /* Added semicolon */
+    background-color: #070;    
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;
+
+}
+.page2 .page .pageBox .pageCard:hover {
+    transform: scale(1.05); /* Scale up */
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2); /* Add shadow for depth */
+    background-color: #090; /* Slightly brighter green */
+
+}
+
+.page2 .page .pageBox .pageCard .img {
+    width: 100%;
+    height: 150px;
+    background-color: #a04;
+    background-size: cover;
+    background-position: center;
+    transition: filter 0.4s ease, transform 0.4s ease;
+
+}
+.page2 .page .pageBox .pageCard .img:hover {
+    filter: brightness(1.1);
+    transform: scale(1.03);
+
+}
+
+.page2 .page .pageBox .pageCard .text {
+    padding: 10px;
+    
+}
+
+.page2 .page .pageBox .pageCard .text .title p {
+    font-size: 15px;
+    display: inline;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+
+}
+
+.page2 .page .pageBox .pageCard .text .title p:hover {
+    text-decoration: underline;
+    color: #ccc;
+    transform: translateY(-2px);
+
+}
+
+/* Entertainment Page Thumbnails */
+#entertainmenPage .pageBox .pageCard:nth-child(1) .img {
+    background-image: url('https://entertainment.inquirer.net/files/2025/11/Jessica-Sanchez-comes-to-PH-11112025-2048x1363.png.avif');
+
+}
+#entertainmenPage .pageBox .pageCard:nth-child(2) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/11/mixcollage-11-nov-2025-02-22-pm-6032_2025-11-11_14-25-18.jpg');
+
+}
+#entertainmenPage .pageBox .pageCard:nth-child(3) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/02/manny-emman_2025-11-02_23-57-27.jpg');
+
+}
+#entertainmenPage .pageBox .pageCard:nth-child(4) .img {
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/1762854010996439101568_803824461170718_6740988201980190145_n.jpg');
+
+}
+#entertainmenPage .pageBox .pageCard:nth-child(5) .img {
+    background-image: url('https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0einQxL-5y6k6HN_u8J4F1UuA4o_GAclLyhuCmRHq3dx5TDql');
+
+}
+
+/* Sports News Thumbnails */
+
+#sportsNews .pageBox .pageCard:nth-child(1) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/11/farm-fresh-foxies-pvl-volleyball_2025-11-11_19-11-10.jpg');
+
+}
+#sportsNews .pageBox .pageCard:nth-child(2) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/11/immaculada-concepcion-college-lady-blue-hawks-ucal-volleyball_2025-11-11_12-40-19.jpg');
+
+}
+#sportsNews .pageBox .pageCard:nth-child(3) .img {
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/1762856032560IMG_9056.webp');
+
+}
+#sportsNews .pageBox .pageCard:nth-child(4) .img {
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/1762870684031PVL%20RC%2025%20Chery%20Tiggo%20vs.%20Capital1%20-%20Yuni%20Batista-2977.JPG');
+
+}
+#sportsNews .pageBox .pageCard:nth-child(5) .img {
+    background-image: url('https://od2-image-api.abs-cbn.com/prod/editorImage/1762868471185IMG_9058.webp');
+
+}
+
+/* Comic Page Thumbnails */
+
+#comicPage .pageBox .pageCard:nth-child(1) .img {
+    background-image: url('https://www.rappler.com/tachyon/2025/05/lipad-darna-may-10-2025.jpg?resize=1280%2C720&zoom=1');
+
+}
+#comicPage .pageBox .pageCard:nth-child(2) .img {
+    background-image: url('https://www.rappler.com/tachyon/2025/09/ilustra-sep-10-20251.jpg?resize=1920%2C1080&zoom=1');
+
+}
+#comicPage .pageBox .pageCard:nth-child(3) .img {
+    background-image: url('https://www.rappler.com/tachyon/2023/06/marcos-year1-art-june-26-2023.jpg?resize=1920%2C1080&zoom=1');
+
+}
+#comicPage .pageBox .pageCard:nth-child(4) .img {
+    background-image: url('https://kwentocomics.com/wp-content/uploads/2025/06/CeciliaLim_intcover.png');
+
+}
+#comicPage .pageBox .pageCard:nth-child(5) .img {
+    background-image: url('https://asiaiplaw.com/storage/media/image/article/1ce4fe042832e6bd7d06697a43055373/banner/831b1ac54cc8db480e3babac5fa2256b/conversions/1705622436319-PICOF2024-FBpgCover1a-extra_large.jpg');
+
+}
+
+/* Fashion News Thumbnails */
+
+#fashionNews .pageBox .pageCard:nth-child(1) .img {
+    background-image: url('https://lh7-rt.googleusercontent.com/docsz/AD_4nXey67A25_EZ5ihl9QxTzQG9CqgimDH9y6-qpJu_QSdjuWBFiwumqBjqAdM1yZ2uo5czRKJ9hwJr68Wa1V3bNzqHm4kjF54bvtZLOrvPUQYHK67_IFixAq2w7beDDeTEuVKhmu6e_MYXqQ_Z-Fnb2b0?key=3J2z0dmfUMLmBZ-Am_M1BQ');
+
+}
+#fashionNews .pageBox .pageCard:nth-child(2) .img {
+    background-image: url('https://mb.com.ph/manilabulletin/uploads/images/2025/10/31/54924.webp');
+
+}
+#fashionNews .pageBox .pageCard:nth-child(3) .img {
+    background-image: url('https://images.gmanews.tv/webpics/2025/10/tech_know_fashion_dost_10-22-2025_2025_10_23_01_31_08.jpg');
+
+}
+#fashionNews .pageBox .pageCard:nth-child(4) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/07/ahtisa-manalo-nawat-itsaragrisil_2025-11-07_14-24-38.jpg');
+
+}
+#fashionNews .pageBox .pageCard:nth-child(5) .img {
+    background-image: url('https://media.philstar.com/photos/2025/11/10/57390054413037517550988148091135951695102874n800xauto_2025-11-10_10-58-04.jpg');
+
+}
+
+/* Editorial Page Thumbnails */
+
+#editorialPage .pageBox .pageCard:nth-child(1) .img {
+    background-image: url('https://cdn4.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2025/11/10/820316.jpg&w=700&q=100&f=webp&t=2.0');
+
+}
+#editorialPage .pageBox .pageCard:nth-child(2) .img {
+    background-image: url('https://cdn4.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2025/11/07/817859.jpg&w=700&q=100&f=webp&t=2.0');
+
+}
+#editorialPage .pageBox .pageCard:nth-child(3) .img {
+    background-image: url('https://cdn4.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2025/11/08/819121.jpeg&w=700&q=100&f=webp&t=2.0');
+
+}
+#editorialPage .pageBox .pageCard:nth-child(4) .img {
+    background-image: url('https://cdn4.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2025/11/09/819589.jpg&w=700&q=100&f=webp&t=2.0');
+
+}
+#editorialPage .pageBox .pageCard:nth-child(5) .img {
+    background-image: url('https://cdn4.premiumread.com/?url=https://www.manilatimes.net/manilatimes/uploads/images/2025/10/30/806071.jpg&w=700&q=100&f=webp&t=2.0');
+
+}
+
+/* Footer Styles */
+
+.footer{
+    padding: 20px 50px;
+    text-align: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.footer-content p {
+    margin: 0;
+    font-size: 14px;
+}
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+.social-links a {
+    font-size: 24px;
+    color: white;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.social-links a:hover {
+    transform: scale(1.2);
+}
+.social-links a:nth-child(1):hover { color: #1877f2; } /* Facebook blue */
+.social-links a:nth-child(2):hover { color: #000000; } /* TikTok black */
+.social-links a:nth-child(3):hover { color: #ff0000; } /* YouTube red */
+.social-links a:nth-child(4):hover { color: #5865f2; } /* Discord purple */
